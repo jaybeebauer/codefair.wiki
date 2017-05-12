@@ -15,3 +15,7 @@ http://www.cdu.edu.au/events/it-code-fair-2016
 http://www.cdu.edu.au/events/it-code-fair-2015
 
  - Site 2015
+
+https://codepen.io/SitePoint/pen/qiAyo
+
+- pure css slideshow
