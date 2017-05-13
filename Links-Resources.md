@@ -19,3 +19,7 @@ http://www.cdu.edu.au/events/it-code-fair-2015
 https://codepen.io/SitePoint/pen/qiAyo
 
 - pure css slideshow
+
+http://fontawesome.io/icons/
+
+- icons
